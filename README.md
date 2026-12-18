@@ -13,30 +13,6 @@ Frontend: [React.js | Vue.js | HTML, CSS, JavaScript]
 Backend: [Django | Flask | Node.js]
 Database: [PostgreSQL | MySQL | MongoDB]
 APIs: [Include relevant APIs like weather data, disaster monitoring, etc.]
-🛠️ Installation & Setup
-Prerequisites
-Before you start, make sure you have the following installed:
-
-Python 3.x (if using Python backend)
-Node.js and npm (if using frontend technologies)
-[Any other required tools]
-1. Clone the Repository
-git clone https://github.com/ezhilezhil/Disaster-Management.git
-2. Install Backend Dependencies
-Navigate to the backend folder and install the required Python packages:
-
-cd backend
-pip install -r requirements.txt
-3. Install Frontend Dependencies
-Navigate to the frontend folder and install the required npm packages:
-
-cd frontend
-npm install
-4. Run the Application
-For the backend:
-
-python manage.py runserver
-For the frontend:
 
 Monitoring live disaster data
 Coordinating response efforts in real-time
@@ -44,8 +20,5 @@ Managing resources and distributing them to affected areas
 🤝 Contributing
 Your contributions are welcome! Whether it's fixing bugs, suggesting new features, or improving documentation, feel free to:
 
-Fork the repository
-Submit issues
-Open pull requests
 Together, we can build a better disaster management system for the world.
 
