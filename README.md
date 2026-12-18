@@ -38,14 +38,6 @@ For the backend:
 python manage.py runserver
 For the frontend:
 
-npm start
-🌐 Usage
-Once you’ve set up the application, you can access the system:
-
-Backend: http://localhost:8000
-Frontend: http://localhost:3000
-Explore features such as:
-
 Monitoring live disaster data
 Coordinating response efforts in real-time
 Managing resources and distributing them to affected areas
